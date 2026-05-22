@@ -10,6 +10,8 @@ I don't just learn concepts — I build things with them. 🚀
 - 📍 Based in Nepal
 
  🛠️ Languages & Technologies
+
+ 
 **Web:**
 HTML | CSS | JavaScript | TypeScript | React
 
