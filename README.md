@@ -8,12 +8,12 @@ I don't just learn concepts — I build things with them. 🚀
 - 🤝 Love working in **collaborative teams**
 - 🌱 Currently exploring **AI, TypeScript, and full-stack development**
 - 📍 Based in Nepal
-- 
-## 🛠️ Languages & Technologies
+
+ 🛠️ Languages & Technologies
 **Web:**
 HTML | CSS | JavaScript | TypeScript | React
 
-Programming:
+**Programming:**
 Python | C | C++
 
  🚀 My Projects
