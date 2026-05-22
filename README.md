@@ -1,6 +1,6 @@
 # Hi there, I'm Anusha Khatri! 👋
 I'm a **Computer Engineering student** who loves turning ideas into real, working projects.
-I don't just learn concepts — I build things with them. 🚀
+I don't just learn concepts — I build things with them. 
 
 ## 👩‍💻 About Me
 - 🎓 Studying **Computer Engineering**
